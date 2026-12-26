@@ -1,0 +1,72 @@
+[
+ {
+  "region": "uterus",
+  "struct": "uterus",
+  "side": "m",
+  "tissue": "uterus",
+  "triangles": 40950,
+  "structures": [
+   "HRA uterus"
+  ]
+ },
+ {
+  "region": "ovary",
+  "struct": "ovary",
+  "side": "l",
+  "tissue": "ovary",
+  "triangles": 424,
+  "structures": [
+   "HRA ovary"
+  ]
+ },
+ {
+  "region": "ovary",
+  "struct": "ovary",
+  "side": "r",
+  "tissue": "ovary",
+  "triangles": 410,
+  "structures": [
+   "HRA ovary"
+  ]
+ },
+ {
+  "region": "ovary",
+  "struct": "tube",
+  "side": "l",
+  "tissue": "uterus",
+  "triangles": 18280,
+  "structures": [
+   "HRA tube"
+  ]
+ },
+ {
+  "region": "ovary",
+  "struct": "tube",
+  "side": "r",
+  "tissue": "uterus",
+  "triangles": 17770,
+  "structures": [
+   "HRA tube"
+  ]
+ },
+ {
+  "region": "breast",
+  "struct": "breast",
+  "side": "l",
+  "tissue": "breast",
+  "triangles": 110369,
+  "structures": [
+   "HRA breast"
+  ]
+ },
+ {
+  "region": "breast",
+  "struct": "breast",
+  "side": "r",
+  "tissue": "breast",
+  "triangles": 110277,
+  "structures": [
+   "HRA breast"
+  ]
+ }
+]

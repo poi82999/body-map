@@ -1,0 +1,112 @@
+// 원본 구조물 이름(za_name, .l/.r 제외)을 클릭 단위 부위로 묶는 규칙. 위에서부터 처음 맞는 규칙을 쓴다.
+// [원본 모델, 부위 id(null이면 제외), 조직, 이름 정규식]
+export const RULES = {
+  bones: [
+    ['skeletal', 'skull', 'bone', /^(Incus|Malleus|Stapes|Vomer|Maxilla)$|ethmoid|sinus of|(frontal|nasal concha|lacrimal|nasal|occipital|palatine|parietal|sphenoid|temporal|zygomatic) bone/i],
+    ['skeletal', 'skull', 'cartilage', /nasal septal cartilage|alar cartilage/i],
+    ['skeletal', 'jaw', 'bone', /^Mandible$/],
+    ['skeletal', 'jaw', 'tooth', /canine|incisor|molar/i],
+    ['skeletal', 'larynx', 'bone', /^Hyoid bone$/],
+    ['skeletal', 'larynx', 'cartilage', /(arytenoid|corniculate|cricoid|thyroid) cartilage/i],
+    ['skeletal', 'cervical-spine', 'bone', /^(Atlas|Axis)|^Vertebra C/],
+    ['skeletal', 'thoracic-spine', 'bone', /^Vertebra T/],
+    ['skeletal', 'lumbar-spine', 'bone', /^Vertebra L/],
+    ['skeletal', 'ribs', 'cartilage', /^Costal cartilage/],
+    ['skeletal', 'ribs', 'bone', / rib$|sternum|Xiphoid/],
+    ['skeletal', 'pelvis', 'bone', /^(Hip bone|Sacrum|Coccyx)$/],
+    ['skeletal', 'thigh', 'bone', /^Femur$/],
+    ['skeletal', 'knee', 'bone', /^Patella$/],
+    ['skeletal', 'lower-leg', 'bone', /^(Tibia|Fibula)$/],
+    ['skeletal', 'ankle', 'bone', /^(Talus|Calcaneus)$/],
+    ['skeletal', 'foot', 'bone', /metatarsal|of foot$|Cuboid|cuneiform|Navicular/],
+    ['skeletal', 'shoulder', 'bone', /^(Clavicle|Scapula)$/],
+    ['skeletal', 'upper-arm', 'bone', /^Humerus$/],
+    ['skeletal', 'forearm', 'bone', /^(Radius|Ulna)$/],
+    ['skeletal', 'wrist', 'bone', /Capitate|Hamate|Lunate|Pisiform|Scaphoid|Trapezium|Trapezoid|Triquetrum/],
+    ['skeletal', 'hand', 'bone', /metacarpal|of hand$/],
+
+    ['joints', 'jaw', 'ligament', /temporomandibular|Sphenomandibular|Stylomandibular/],
+    ['joints', 'cervical-spine', 'disc', /^(Intervertebral disc|Nucleus pulposus) C/],
+    ['joints', 'thoracic-spine', 'disc', /^(Intervertebral disc|Nucleus pulposus) T/],
+    ['joints', 'lumbar-spine', 'disc', /^(Intervertebral disc|Nucleus pulposus) L/],
+    ['joints', 'shoulder', 'ligament', /glenohumeral|Glenoid|Coracohumeral|Transverse humeral|cromioclavicular|Conoid|Trapezoid lig|sternoclavicular|Interclavicular/],
+    ['joints', 'elbow', 'ligament', /elbow|Annular ligament of radius|^(Radial|Ulnar) collateral ligament$/],
+    ['joints', 'forearm', 'ligament', /membrane of forearm/],
+    ['joints', 'wrist', 'ligament', /radio-ulnar|carpal|triquetral|wrist|Scapho|Radioscapho|capitate|Ulno/],
+    ['joints', 'hand', 'ligament', /metacarp|of hand$|distal interphalangeal joints$|proximal interphalangeal joints$|Palmar interphalangeal/],
+    ['joints', 'pelvis', 'ligament', /pubic|sacro-iliac|Sacrospinous|Sacrotuberous|Iliolumbar|Sacrococcygeal|Obturator/i],
+    ['joints', 'hip', 'ligament', /hip joint|femoral ligament|acetabular|head of femur|Frenula/i],
+    ['joints', 'knee', 'cartilage', /^(Medial|Lateral) meniscus$/],
+    ['joints', 'knee', 'ligament', /knee|cruciate|menisc|popliteal|Popliteofibular|collateral ligament|patellar|fibular head|superior tibiofibular/],
+    ['joints', 'lower-leg', 'ligament', /membrane of leg/],
+    ['joints', 'ankle', 'ligament', /tibiofibular|Tibio|tibiotalar|talocalcaneal|Talocalcaneal/],
+    ['joints', 'foot', 'ligament', /metatars|of foot$|great toe|Plantar|plantar|Calcaneo|Cuneo|cuneo|cuneiform|Talonavicular|sesamoid/i],
+    // 척추 전체에 걸치거나 다른 부위를 가리는 막·인대는 제외
+    ['joints', null, '', /longitudinal|Intercornual|Interspinous|flava|Nuchal|Supraspinous|Quadrangular|cricothyroid|thyrohyoid|Cricopharyngeal|intercostal|Costotransverse|head of rib|Triradiate|Stylohyoid/],
+  ],
+  muscles: [
+    // 근육을 덮는 막, 윤활주머니, 힘줄집과 눈·목 안쪽의 작은 근육은 제외
+    ['muscular', null, '', /fascia$|fascia of|^Fascia lata$|bursa|sheath|retinaculum|septum|arch$|Inguinal|transverse meta|Palmar aponeurosis|Superficial layer|layer of thoraco/i],
+    ['muscular', null, '', /arytenoid|thyro-|crico|pharyn|Platysma|tendinous ring|(Inferior|Superior|Medial|Lateral) (oblique|rectus)|tarsus|palpebrae|Trochlea|glossus/i],
+    ['muscular', 'pelvic-floor', 'muscle', /coccygeus|Pubo-analis|levator ani|anal sphincter/i],
+    ['muscular', 'diaphragm', 'muscle', /^Diaphragm$/],
+    ['muscular', 'calf-muscles', 'tendon', /^Calcaneal tendon$/],
+    ['muscular', 'foot-muscles', 'tendon', /^Plantar aponeurosis$/],
+    ['muscular', 'thigh-muscles', 'tendon', /^Iliotibial tract$/],
+    ['muscular', 'abdominal-muscles', 'tendon', /^Linea alba$/],
+    ['muscular', 'face-muscles', 'tendon', /^Epicranial aponeurosis$/],
+    ['muscular', 'face-muscles', 'muscle', /masseter|pterygoid|Temporalis|Frontalis|Occipitalis|Temporoparietalis|Bucinator|Corrugator|Depressor|Levator (anguli|labii|naso)|Mentalis|Nasalis|Orbicularis|orbicularis|Procerus|Risorius|Zygomaticus/],
+    ['muscular', 'neck-muscles', 'muscle', /hyoid|digastric|Sternothyroid|capitis|colli|Scalenus|Sternocleido|Levator scapulae/],
+    ['muscular', 'shoulder-muscles', 'muscle', /deltoid|spinatus|Subscapularis|Teres/],
+    ['muscular', 'chest-muscles', 'muscle', /pectoralis|Serratus anterior|Subclavius|intercostal|Transversus thoracis/i],
+    ['muscular', 'abdominal-muscles', 'muscle', /abdominal oblique|Pyramidalis|abdominis/],
+    ['muscular', 'back-muscles', 'muscle', /trapezius|Latissimus|Rhomboid|Serratus posterior|thoracis|lumborum|Rotatores|costarum/],
+    ['muscular', 'arm-muscles', 'muscle', /brachii|Brachialis|Coracobrachialis|Anconeus/],
+    ['muscular', 'gluteal-muscles', 'muscle', /Gluteus|Tensor fasciae|Piriformis|gemellus|Obturator internus|Quadratus femoris|Iliacus|Psoas/],
+    ['muscular', 'thigh-muscles', 'muscle', /femoris|Sartorius|Vastus|Adductor (brevis|longus|magnus|minimus)|Gracilis|Obturator externus|Pectineus|Semi(membra|tendi)nosus/],
+    ['muscular', 'calf-muscles', 'muscle', /Tibialis|digitorum longus|hallucis longus|Fibularis|gastrocnemius|Soleus|Plantaris|Popliteus/],
+    ['muscular', 'foot-muscles', 'muscle', /of foot|hallucis|digitorum brevis|Plantar interossei|plantae/],
+    ['muscular', 'hand-muscles', 'muscle', /of hand|Abductor pollicis brevis|flexor pollicis brevis|adductor pollicis|Opponens|Palmar interossei/],
+    ['muscular', 'forearm-muscles', 'muscle', /digitorum|pollicis|Pronator|pronator|carpi|Palmaris|indicis|Supinator|Brachioradialis|digiti minimi/],
+  ],
+  organs: [
+    ['nervous', 'brain', 'brain', /gyr|sulcus|sulci|_Fis|lobule|temporal pole|occipital pole|temporal plane|^Insula|^Cuneus|Precuneus|White matter of telencephalon|Corpus callosum/i],
+    ['nervous', 'brain', 'cerebellum', /Culmen|Declive|Flocculus$|Folium|vermis|Lingula of cerebellum|Tonsil of cerebellum|^Pons$|^Midbrain$|Medulla oblongata$/],
+    ['nervous', 'eye', 'eye', /^Sclera$|^Cornea$/],
+    ['nervous', 'eye', 'iris', /^Iris$/],
+    ['cardiovascular', 'heart', 'heart', /^(Left|Right) (atrium|ventricle)$/],
+    ['cardiovascular', 'heart', 'artery', /coronary artery|interventricular artery|Circumflex artery of heart/],
+    ['cardiovascular', 'heart', 'vein', /cardiac vein|Coronary sinus|Superior vena cava/],
+    ['cardiovascular', 'aorta', 'artery', /^(Ascending|Thoracic|Abdominal) aorta$|^Aortic arch$/],
+    ['cardiovascular', 'lungs', 'vein', /Pulmonary trunk|(Left|Right) pulmonary artery/],
+    ['visceral', 'lungs', 'lung', /lobe of (left|right) lung/],
+    ['visceral', 'airway', 'airway', /^Trachea$|bronchus/],
+    ['visceral', 'thyroid', 'gland', /^(Thyroid gland|(Inferior|Superior) parathyroid gland)$/],
+    ['visceral', 'esophagus', 'gut', /^Oesophagus$/],
+    ['visceral', 'stomach', 'stomach', /^Stomach$/],
+    ['visceral', 'liver', 'liver', /^Liver$|of liver/],
+    ['visceral', 'gallbladder', 'bile', /^(Gallbladder|Bile duct)$/],
+    ['visceral', 'pancreas', 'pancreas', /^Pancreas$/],
+    ['visceral', 'small-intestine', 'gut', /^(Duodenum|Jejunum)$/],
+    ['visceral', 'large-intestine', 'colon', / colon$|taenia$/],
+    ['visceral', 'appendix', 'appendix', /^Vermiform appendix$/],
+    ['visceral', 'kidney', 'kidney', /^Kidney$/],
+    ['visceral', 'kidney', 'urinary', /^(Renal pelvis|Ureter)$/],
+    ['visceral', 'adrenal', 'gland', /^Suprarenal gland$/],
+    ['visceral', 'bladder', 'urinary', /^(Urinary bladder|Urethra)$/],
+    ['visceral', 'prostate', 'gland', /^(Prostate|Seminal gland)$/],
+    ['visceral', 'testis', 'gland', /^(Testis|Epididymis|Ductus deferens)$/],
+    ['lymphatic', 'spleen', 'spleen', /^Spleen$/],
+  ],
+};
+
+export function classify(layer, source, name) {
+  return RULES[layer].find(([s, , , re]) => s === source && re.test(name));
+}
+
+export function splitSide(zaName) {
+  const m = /^(.*)\.([lr])$/.exec(zaName);
+  if (m) return [m[1], m[2]];
+  const lung = /\b(left|right) lung\b/.exec(zaName) ?? /^(Left|Right) pulmonary artery/.exec(zaName);
+  return [zaName, lung ? lung[1][0].toLowerCase() : 'm'];
+}

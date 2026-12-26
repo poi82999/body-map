@@ -1,0 +1,558 @@
+[
+ {
+  "region": "adrenal",
+  "struct": "adrenal",
+  "side": "l",
+  "tissue": "gland",
+  "triangles": 1398,
+  "structures": [
+   "Suprarenal gland"
+  ]
+ },
+ {
+  "region": "adrenal",
+  "struct": "adrenal",
+  "side": "r",
+  "tissue": "gland",
+  "triangles": 802,
+  "structures": [
+   "Suprarenal gland"
+  ]
+ },
+ {
+  "region": "airway",
+  "struct": "airway",
+  "side": "m",
+  "tissue": "airway",
+  "triangles": 30671,
+  "structures": [
+   "(Anteromedial basal segmental bronchus of left lung)",
+   "Anterior basal segmental bronchus of left lung (BVIII)",
+   "Anterior basal segmental bronchus of right lung (BVIII)",
+   "Anterior segmental bronchus of left lung (BIII)",
+   "Anterior segmental bronchus of right lung (BIII)",
+   "Apical segmental bronchus of right lung (BI)",
+   "Apicoposterior segmental bronchus of left lung (BI+BII)",
+   "Inferior lingular segmental bronchus of left lung (BV)",
+   "Intermediate bronchus",
+   "Lateral basal segmental bronchus of left lung (BIX)",
+   "Lateral basal segmental bronchus of right lung (BIX)",
+   "Lateral segmental bronchus of right lung (BIV)",
+   "Left inferior lobar bronchus",
+   "Left main bronchus",
+   "Left superior lobar bronchus",
+   "Medial basal segmental bronchus of left lung (BVII)",
+   "Medial basal segmental bronchus of right lung (BVII)",
+   "Medial segmental bronchus of right lung (BV)",
+   "Middle lobar bronchus",
+   "Posterior basal segmental bronchus of left lung (BX)",
+   "Posterior basal segmental bronchus of right lung (BX)",
+   "Posterior segmental bronchus of right lung (BII)",
+   "Right inferior lobar bronchus",
+   "Right main bronchus",
+   "Right superior lobar bronchus",
+   "Superior lingular segmental bronchus of left lung (BIV)",
+   "Superior segmental bronchus of left lung (BVI)",
+   "Superior segmental bronchus of right lung (BVI)",
+   "Trachea"
+  ]
+ },
+ {
+  "region": "aorta",
+  "struct": "aorta",
+  "side": "m",
+  "tissue": "artery",
+  "triangles": 1406,
+  "structures": [
+   "Abdominal aorta",
+   "Aortic arch",
+   "Ascending aorta",
+   "Thoracic aorta"
+  ]
+ },
+ {
+  "region": "appendix",
+  "struct": "appendix",
+  "side": "m",
+  "tissue": "appendix",
+  "triangles": 286,
+  "structures": [
+   "Vermiform appendix"
+  ]
+ },
+ {
+  "region": "bladder",
+  "struct": "bladder",
+  "side": "m",
+  "tissue": "urinary",
+  "triangles": 1062,
+  "structures": [
+   "Urinary bladder"
+  ]
+ },
+ {
+  "region": "bladder",
+  "struct": "urethra",
+  "side": "m",
+  "tissue": "urinary",
+  "triangles": 1008,
+  "structures": [
+   "Urethra"
+  ]
+ },
+ {
+  "region": "brain",
+  "struct": "brainstem",
+  "side": "l",
+  "tissue": "cerebellum",
+  "triangles": 10051,
+  "structures": [
+   "Medulla oblongata",
+   "Midbrain",
+   "Pons"
+  ]
+ },
+ {
+  "region": "brain",
+  "struct": "brainstem",
+  "side": "r",
+  "tissue": "cerebellum",
+  "triangles": 10049,
+  "structures": [
+   "Medulla oblongata",
+   "Midbrain",
+   "Pons"
+  ]
+ },
+ {
+  "region": "brain",
+  "struct": "cerebellum",
+  "side": "m",
+  "tissue": "brain",
+  "triangles": 41500,
+  "structures": [
+   "Anterior quadrangular lobule",
+   "Biventral lobule",
+   "Central lobule",
+   "Gracile lobule",
+   "Inferior semilunar lobule",
+   "Posterior quadrangular lobule",
+   "Superior semilunar lobule",
+   "Wing of central lobule"
+  ]
+ },
+ {
+  "region": "brain",
+  "struct": "cerebellum",
+  "side": "m",
+  "tissue": "cerebellum",
+  "triangles": 11908,
+  "structures": [
+   "Culmen",
+   "Declive",
+   "Flocculus",
+   "Folium of vermis",
+   "Lingula of cerebellum",
+   "Nodule of vermis",
+   "Pyramis of vermis",
+   "Tonsil of cerebellum",
+   "Tuber of vermis",
+   "Uvula of vermis"
+  ]
+ },
+ {
+  "region": "brain",
+  "struct": "cerebrum",
+  "side": "m",
+  "tissue": "brain",
+  "triangles": 213905,
+  "structures": [
+   " Posterior transverse collateral sulcus",
+   "Angular gyrus",
+   "Anterior occipital sulcus*",
+   "Calcarine sulcus",
+   "Central sulcus",
+   "Cingulate gyrus (Posteroventral part*)",
+   "Cingulate gyrus and sulcus (Middle anterior part)",
+   "Cingulate gyrus and sulcus (Middle posterior part)",
+   "Cingulate gyrus and sulcus (Posterior dorsal part)",
+   "Cingulate sulcus (Marginal part*)",
+   "Circular sulcus of insula",
+   "Collateral sulcus",
+   "Corpus callosum",
+   "Cuneus",
+   "Inferior frontal sulcus",
+   "Inferior occipital gyrus and sulcus*",
+   "Inferior temporal gyrus",
+   "Inferior temporal sulcus",
+   "Insula (Subcentral gyrus and ant. and post. sulci*)",
+   "Intraparietal sulcus",
+   "Lat_Fis-ant-Horizont",
+   "Lat_Fis-ant-Vertical",
+   "Lat_Fis-post",
+   "Lateral occipital gyrus (Middle occipital gyrus*)",
+   "Lateral occipitotemporal gyrus",
+   "Lingual gyrus",
+   "Lunate sulcus",
+   "Medial occipitotemporal gyrus (Parahippocampal*)",
+   "Middle frontal gyrus",
+   "Middle temporal gyrus",
+   "Occipital pole",
+   "Occipitotemporal sulcus (Lateral part*)",
+   "Olfactory sulcus",
+   "Opercular part of inferior frontal gyrus",
+   "Orbital gyri",
+   "Orbital gyri (Frontomarginal gyrus and sulcus*)",
+   "Orbital part of  inferior frontal gyrus",
+   "Orbital sulci (H-shaped orbital sulci*)",
+   "Orbital sulci (Lateral Orbital sulcus*)",
+   "Paracentral gyrus and sulcus*",
+   "Paracentral sulcus",
+   "Parieto-occipital sulcus",
+   "Postcentral gyrus",
+   "Postcentral sulcus",
+   "Precentral gyrus",
+   "Precentral sulcus (Superior part)*",
+   "Precentral sulcus (inferior part)*",
+   "Precuneus",
+   "Straight gyrus (Gyrus rectus)",
+   "Subparietal sulcus",
+   "Sulcus interm_prim-Jensen",
+   "Superior frontal gyrus",
+   "Superior frontal sulcus",
+   "Superior occipital gyri",
+   "Superior parietal lobule",
+   "Superior temporal gyrus (Lateral part)",
+   "Superior temporal sulcus",
+   "Supramarginal gyrus",
+   "Temporal plane",
+   "Temporal pole",
+   "Transverse frontopolar gyrus and sulcus*",
+   "Transverse occipital sulcus",
+   "Transverse temporal gyri",
+   "Triangular part of inferior frontal gyrus",
+   "White matter of telencephalon"
+  ]
+ },
+ {
+  "region": "esophagus",
+  "struct": "esophagus",
+  "side": "m",
+  "tissue": "gut",
+  "triangles": 5712,
+  "structures": [
+   "Oesophagus"
+  ]
+ },
+ {
+  "region": "eye",
+  "struct": "eye",
+  "side": "l",
+  "tissue": "eye",
+  "triangles": 3251,
+  "structures": [
+   "Cornea",
+   "Sclera"
+  ]
+ },
+ {
+  "region": "eye",
+  "struct": "eye",
+  "side": "l",
+  "tissue": "iris",
+  "triangles": 1460,
+  "structures": [
+   "Iris"
+  ]
+ },
+ {
+  "region": "eye",
+  "struct": "eye",
+  "side": "r",
+  "tissue": "eye",
+  "triangles": 3250,
+  "structures": [
+   "Cornea",
+   "Sclera"
+  ]
+ },
+ {
+  "region": "eye",
+  "struct": "eye",
+  "side": "r",
+  "tissue": "iris",
+  "triangles": 1460,
+  "structures": [
+   "Iris"
+  ]
+ },
+ {
+  "region": "gallbladder",
+  "struct": "gallbladder",
+  "side": "m",
+  "tissue": "bile",
+  "triangles": 1088,
+  "structures": [
+   "Bile duct",
+   "Gallbladder"
+  ]
+ },
+ {
+  "region": "heart",
+  "struct": "coronary",
+  "side": "m",
+  "tissue": "artery",
+  "triangles": 28318,
+  "structures": [
+   "Anterior interventricular artery",
+   "Circumflex artery of heart",
+   "Left coronary artery",
+   "Right coronary artery",
+   "Right inferolateral branch of right coronary artery",
+   "Septal branches of anterior interventricular artery"
+  ]
+ },
+ {
+  "region": "heart",
+  "struct": "coronary",
+  "side": "m",
+  "tissue": "vein",
+  "triangles": 16831,
+  "structures": [
+   "Coronary sinus",
+   "Great cardiac vein",
+   "Middle cardiac vein"
+  ]
+ },
+ {
+  "region": "heart",
+  "struct": "heart",
+  "side": "m",
+  "tissue": "heart",
+  "triangles": 25322,
+  "structures": [
+   "Left atrium",
+   "Left ventricle",
+   "Right atrium",
+   "Right ventricle"
+  ]
+ },
+ {
+  "region": "heart",
+  "struct": "heart",
+  "side": "m",
+  "tissue": "vein",
+  "triangles": 100,
+  "structures": [
+   "Superior vena cava"
+  ]
+ },
+ {
+  "region": "kidney",
+  "struct": "kidney",
+  "side": "l",
+  "tissue": "kidney",
+  "triangles": 1042,
+  "structures": [
+   "Kidney"
+  ]
+ },
+ {
+  "region": "kidney",
+  "struct": "kidney",
+  "side": "r",
+  "tissue": "kidney",
+  "triangles": 812,
+  "structures": [
+   "Kidney"
+  ]
+ },
+ {
+  "region": "kidney",
+  "struct": "ureter",
+  "side": "l",
+  "tissue": "urinary",
+  "triangles": 1528,
+  "structures": [
+   "Renal pelvis",
+   "Ureter"
+  ]
+ },
+ {
+  "region": "kidney",
+  "struct": "ureter",
+  "side": "r",
+  "tissue": "urinary",
+  "triangles": 1614,
+  "structures": [
+   "Renal pelvis",
+   "Ureter"
+  ]
+ },
+ {
+  "region": "large-intestine",
+  "struct": "colon",
+  "side": "m",
+  "tissue": "colon",
+  "triangles": 28706,
+  "structures": [
+   "Ascending colon",
+   "Descending colon",
+   "Free taenia",
+   "Mesocolic taenia",
+   "Omental taenia",
+   "Sigmoid colon",
+   "Transverse colon"
+  ]
+ },
+ {
+  "region": "liver",
+  "struct": "liver",
+  "side": "m",
+  "tissue": "liver",
+  "triangles": 13726,
+  "structures": [
+   "Anterior lateral segment of liver (VI)",
+   "Anterior medial segment of liver (V)",
+   "Left anterior lateral segment of liver (III)",
+   "Left medial segment of liver (IV)",
+   "Left posterior lateral segment of liver (II)",
+   "Liver",
+   "Posterior lateral segment of liver (VII)",
+   "Posterior medial segment of liver (VIII)",
+   "Posterior segment of liver (I)"
+  ]
+ },
+ {
+  "region": "lungs",
+  "struct": "lung",
+  "side": "l",
+  "tissue": "lung",
+  "triangles": 6483,
+  "structures": [
+   "Inferior lobe of left lung",
+   "Superior lobe of left lung"
+  ]
+ },
+ {
+  "region": "lungs",
+  "struct": "lung",
+  "side": "r",
+  "tissue": "lung",
+  "triangles": 8293,
+  "structures": [
+   "Inferior lobe of right lung",
+   "Middle lobe of right lung",
+   "Superior lobe of right lung"
+  ]
+ },
+ {
+  "region": "lungs",
+  "struct": "pulmonary-vessels",
+  "side": "m",
+  "tissue": "vein",
+  "triangles": 1080,
+  "structures": [
+   "Left pulmonary artery",
+   "Pulmonary trunk",
+   "Right pulmonary artery"
+  ]
+ },
+ {
+  "region": "pancreas",
+  "struct": "pancreas",
+  "side": "m",
+  "tissue": "pancreas",
+  "triangles": 1826,
+  "structures": [
+   "Pancreas"
+  ]
+ },
+ {
+  "region": "prostate",
+  "struct": "prostate",
+  "side": "m",
+  "tissue": "gland",
+  "triangles": 1014,
+  "structures": [
+   "Prostate",
+   "Seminal gland"
+  ]
+ },
+ {
+  "region": "small-intestine",
+  "struct": "duodenum",
+  "side": "m",
+  "tissue": "gut",
+  "triangles": 611,
+  "structures": [
+   "Duodenum"
+  ]
+ },
+ {
+  "region": "small-intestine",
+  "struct": "small-intestine",
+  "side": "m",
+  "tissue": "gut",
+  "triangles": 9674,
+  "structures": [
+   "Jejunum"
+  ]
+ },
+ {
+  "region": "spleen",
+  "struct": "spleen",
+  "side": "m",
+  "tissue": "spleen",
+  "triangles": 798,
+  "structures": [
+   "Spleen"
+  ]
+ },
+ {
+  "region": "stomach",
+  "struct": "stomach",
+  "side": "m",
+  "tissue": "stomach",
+  "triangles": 3313,
+  "structures": [
+   "Stomach"
+  ]
+ },
+ {
+  "region": "testis",
+  "struct": "testis",
+  "side": "l",
+  "tissue": "gland",
+  "triangles": 2482,
+  "structures": [
+   "Ductus deferens",
+   "Epididymis",
+   "Testis"
+  ]
+ },
+ {
+  "region": "testis",
+  "struct": "testis",
+  "side": "r",
+  "tissue": "gland",
+  "triangles": 2478,
+  "structures": [
+   "Ductus deferens",
+   "Epididymis",
+   "Testis"
+  ]
+ },
+ {
+  "region": "thyroid",
+  "struct": "thyroid",
+  "side": "m",
+  "tissue": "gland",
+  "triangles": 1422,
+  "structures": [
+   "Inferior parathyroid gland",
+   "Superior parathyroid gland",
+   "Thyroid gland"
+  ]
+ }
+]

@@ -1,0 +1,2109 @@
+[
+ {
+  "region": "abdominal-muscles",
+  "struct": "external-oblique",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 29622,
+  "structures": [
+   "External abdominal oblique muscle"
+  ]
+ },
+ {
+  "region": "abdominal-muscles",
+  "struct": "external-oblique",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 29622,
+  "structures": [
+   "External abdominal oblique muscle"
+  ]
+ },
+ {
+  "region": "abdominal-muscles",
+  "struct": "internal-oblique",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 5758,
+  "structures": [
+   "Internal abdominal oblique muscle"
+  ]
+ },
+ {
+  "region": "abdominal-muscles",
+  "struct": "internal-oblique",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 5762,
+  "structures": [
+   "Internal abdominal oblique muscle"
+  ]
+ },
+ {
+  "region": "abdominal-muscles",
+  "struct": "linea-alba",
+  "side": "m",
+  "tissue": "tendon",
+  "triangles": 74,
+  "structures": [
+   "Linea alba"
+  ]
+ },
+ {
+  "region": "abdominal-muscles",
+  "struct": "rectus-abdominis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 4340,
+  "structures": [
+   "Pyramidalis muscle",
+   "Rectus abdominis muscle"
+  ]
+ },
+ {
+  "region": "abdominal-muscles",
+  "struct": "rectus-abdominis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 4341,
+  "structures": [
+   "Pyramidalis muscle",
+   "Rectus abdominis muscle"
+  ]
+ },
+ {
+  "region": "abdominal-muscles",
+  "struct": "transversus",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 6864,
+  "structures": [
+   "Transversus abdominis muscle"
+  ]
+ },
+ {
+  "region": "abdominal-muscles",
+  "struct": "transversus",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 6864,
+  "structures": [
+   "Transversus abdominis muscle"
+  ]
+ },
+ {
+  "region": "arm-muscles",
+  "struct": "biceps",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1175,
+  "structures": [
+   "Long head of biceps brachii",
+   "Short head of biceps brachii"
+  ]
+ },
+ {
+  "region": "arm-muscles",
+  "struct": "biceps",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1176,
+  "structures": [
+   "Long head of biceps brachii",
+   "Short head of biceps brachii"
+  ]
+ },
+ {
+  "region": "arm-muscles",
+  "struct": "brachialis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 693,
+  "structures": [
+   "Brachialis muscle"
+  ]
+ },
+ {
+  "region": "arm-muscles",
+  "struct": "brachialis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 694,
+  "structures": [
+   "Brachialis muscle"
+  ]
+ },
+ {
+  "region": "arm-muscles",
+  "struct": "coracobrachialis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 230,
+  "structures": [
+   "Coracobrachialis muscle"
+  ]
+ },
+ {
+  "region": "arm-muscles",
+  "struct": "coracobrachialis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 230,
+  "structures": [
+   "Coracobrachialis muscle"
+  ]
+ },
+ {
+  "region": "arm-muscles",
+  "struct": "triceps",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 2444,
+  "structures": [
+   "Anconeus muscle",
+   "Lateral head of triceps brachii",
+   "Long head of triceps brachii",
+   "Medial head of triceps brachii"
+  ]
+ },
+ {
+  "region": "arm-muscles",
+  "struct": "triceps",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 2443,
+  "structures": [
+   "Anconeus muscle",
+   "Lateral head of triceps brachii",
+   "Long head of triceps brachii",
+   "Medial head of triceps brachii"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "iliocostalis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 3160,
+  "structures": [
+   "Iliocostalis lumborum muscle",
+   "Iliocostalis thoracis muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "iliocostalis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 3160,
+  "structures": [
+   "Iliocostalis lumborum muscle",
+   "Iliocostalis thoracis muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "latissimus",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 4316,
+  "structures": [
+   "Latissimus dorsi muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "latissimus",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 4315,
+  "structures": [
+   "Latissimus dorsi muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "longissimus",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 4020,
+  "structures": [
+   "Longissimus thoracis muscle",
+   "Semispinalis thoracis muscle",
+   "Spinalis thoracis muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "longissimus",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 4018,
+  "structures": [
+   "Longissimus thoracis muscle",
+   "Semispinalis thoracis muscle",
+   "Spinalis thoracis muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "multifidus",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 6444,
+  "structures": [
+   "Dorsal parts of lateral intertransversarii lumborum muscles",
+   "Interspinales lumborum muscles",
+   "Interspinales thoracis muscles",
+   "Multifidus lumborum muscle",
+   "Multifidus thoracis muscle",
+   "Rotatores",
+   "Ventral parts of lateral intertransversarii lumborum muscles"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "multifidus",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 6442,
+  "structures": [
+   "Dorsal parts of lateral intertransversarii lumborum muscles",
+   "Interspinales lumborum muscles",
+   "Interspinales thoracis muscles",
+   "Multifidus lumborum muscle",
+   "Multifidus thoracis muscle",
+   "Rotatores",
+   "Ventral parts of lateral intertransversarii lumborum muscles"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "quadratus-lumborum",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 566,
+  "structures": [
+   "Quadratus lumborum muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "quadratus-lumborum",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 564,
+  "structures": [
+   "Quadratus lumborum muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "rhomboids",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1381,
+  "structures": [
+   "Rhomboid major muscle",
+   "Rhomboid minor muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "rhomboids",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1385,
+  "structures": [
+   "Rhomboid major muscle",
+   "Rhomboid minor muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "serratus-posterior",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 4882,
+  "structures": [
+   "Levatores breves costarum",
+   "Levatores longi costarum",
+   "Serratus posterior inferior muscle",
+   "Serratus posterior superior muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "serratus-posterior",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 4873,
+  "structures": [
+   "Levatores breves costarum",
+   "Levatores longi costarum",
+   "Serratus posterior inferior muscle",
+   "Serratus posterior superior muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "trapezius-lower",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1349,
+  "structures": [
+   "Ascending part of trapezius muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "trapezius-lower",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1348,
+  "structures": [
+   "Ascending part of trapezius muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "trapezius-mid",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 649,
+  "structures": [
+   "Transverse part of trapezius muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "trapezius-mid",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 651,
+  "structures": [
+   "Transverse part of trapezius muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "trapezius-upper",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 957,
+  "structures": [
+   "Descending part of trapezius muscle"
+  ]
+ },
+ {
+  "region": "back-muscles",
+  "struct": "trapezius-upper",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 958,
+  "structures": [
+   "Descending part of trapezius muscle"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "achilles",
+  "side": "l",
+  "tissue": "tendon",
+  "triangles": 875,
+  "structures": [
+   "Calcaneal tendon"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "achilles",
+  "side": "r",
+  "tissue": "tendon",
+  "triangles": 875,
+  "structures": [
+   "Calcaneal tendon"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "fibularis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1979,
+  "structures": [
+   "Fibularis brevis muscle",
+   "Fibularis longus muscle",
+   "Fibularis tertius muscle"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "fibularis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1977,
+  "structures": [
+   "Fibularis brevis muscle",
+   "Fibularis longus muscle",
+   "Fibularis tertius muscle"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "gastrocnemius-lateral",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1148,
+  "structures": [
+   "Lateral head of gastrocnemius"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "gastrocnemius-lateral",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1152,
+  "structures": [
+   "Lateral head of gastrocnemius"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "gastrocnemius-medial",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1337,
+  "structures": [
+   "Medial head of gastrocnemius"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "gastrocnemius-medial",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1330,
+  "structures": [
+   "Medial head of gastrocnemius"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "popliteus",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 353,
+  "structures": [
+   "Popliteus muscle"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "popliteus",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 351,
+  "structures": [
+   "Popliteus muscle"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "soleus",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 2478,
+  "structures": [
+   "Plantaris muscle",
+   "Soleus muscle"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "soleus",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 2475,
+  "structures": [
+   "Plantaris muscle",
+   "Soleus muscle"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "tibialis-anterior",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 700,
+  "structures": [
+   "Tibialis anterior muscle"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "tibialis-anterior",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 700,
+  "structures": [
+   "Tibialis anterior muscle"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "tibialis-posterior",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1102,
+  "structures": [
+   "Tibialis posterior muscle"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "tibialis-posterior",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1102,
+  "structures": [
+   "Tibialis posterior muscle"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "toe-extensors",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 2198,
+  "structures": [
+   "Extensor digitorum longus",
+   "Extensor hallucis longus",
+   "Tendon of extensor digitorum longus"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "toe-extensors",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 2198,
+  "structures": [
+   "Extensor digitorum longus",
+   "Extensor hallucis longus",
+   "Tendon of extensor digitorum longus"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "toe-flexors",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 2537,
+  "structures": [
+   "Flexor digitorum longus",
+   "Flexor hallucis longus"
+  ]
+ },
+ {
+  "region": "calf-muscles",
+  "struct": "toe-flexors",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 2536,
+  "structures": [
+   "Flexor digitorum longus",
+   "Flexor hallucis longus"
+  ]
+ },
+ {
+  "region": "chest-muscles",
+  "struct": "intercostals",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 24266,
+  "structures": [
+   "External intercostal muscles",
+   "Innermost intercostal muscles",
+   "Internal intercostal muscles",
+   "Transversus thoracis muscle"
+  ]
+ },
+ {
+  "region": "chest-muscles",
+  "struct": "intercostals",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 24268,
+  "structures": [
+   "External intercostal muscles",
+   "Innermost intercostal muscles",
+   "Internal intercostal muscles",
+   "Transversus thoracis muscle"
+  ]
+ },
+ {
+  "region": "chest-muscles",
+  "struct": "pec-major",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1781,
+  "structures": [
+   "(Abdominal part of pectoralis major muscle)",
+   "Clavicular head of pectoralis major muscle",
+   "Sternocostal head of pectoralis major muscle"
+  ]
+ },
+ {
+  "region": "chest-muscles",
+  "struct": "pec-major",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1764,
+  "structures": [
+   "(Abdominal part of pectoralis major muscle)",
+   "Clavicular head of pectoralis major muscle",
+   "Sternocostal head of pectoralis major muscle"
+  ]
+ },
+ {
+  "region": "chest-muscles",
+  "struct": "pec-minor",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 826,
+  "structures": [
+   "Pectoralis minor muscle"
+  ]
+ },
+ {
+  "region": "chest-muscles",
+  "struct": "pec-minor",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 826,
+  "structures": [
+   "Pectoralis minor muscle"
+  ]
+ },
+ {
+  "region": "chest-muscles",
+  "struct": "serratus-anterior",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 5044,
+  "structures": [
+   "Serratus anterior muscle"
+  ]
+ },
+ {
+  "region": "chest-muscles",
+  "struct": "serratus-anterior",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 5046,
+  "structures": [
+   "Serratus anterior muscle"
+  ]
+ },
+ {
+  "region": "chest-muscles",
+  "struct": "subclavius",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 222,
+  "structures": [
+   "Subclavius muscle"
+  ]
+ },
+ {
+  "region": "chest-muscles",
+  "struct": "subclavius",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 218,
+  "structures": [
+   "Subclavius muscle"
+  ]
+ },
+ {
+  "region": "diaphragm",
+  "struct": "diaphragm",
+  "side": "m",
+  "tissue": "muscle",
+  "triangles": 7771,
+  "structures": [
+   "Diaphragm"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "frontalis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1691,
+  "structures": [
+   "Corrugator supercilii",
+   "Frontalis muscle",
+   "Procerus muscle"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "frontalis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1689,
+  "structures": [
+   "Corrugator supercilii",
+   "Frontalis muscle",
+   "Procerus muscle"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "masseter",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1058,
+  "structures": [
+   "Deep part of masseter",
+   "Superficial part of masseter"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "masseter",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1055,
+  "structures": [
+   "Deep part of masseter",
+   "Superficial part of masseter"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "mouth",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 4883,
+  "structures": [
+   "Bucinator",
+   "Depressor anguli oris",
+   "Depressor labii inferioris",
+   "Depressor septi nasi",
+   "Levator anguli oris",
+   "Levator labii superioris",
+   "Levator nasolabialis",
+   "Mentalis muscle",
+   "Nasalis muscle",
+   "Orbicularis oris muscle",
+   "Risorius muscle",
+   "Zygomaticus major muscle",
+   "Zygomaticus minor muscle"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "mouth",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 4869,
+  "structures": [
+   "Bucinator",
+   "Depressor anguli oris",
+   "Depressor labii inferioris",
+   "Depressor septi nasi",
+   "Levator anguli oris",
+   "Levator labii superioris",
+   "Levator nasolabialis",
+   "Mentalis muscle",
+   "Nasalis muscle",
+   "Orbicularis oris muscle",
+   "Risorius muscle",
+   "Zygomaticus major muscle",
+   "Zygomaticus minor muscle"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "occipitalis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 3205,
+  "structures": [
+   "Occipitalis muscle",
+   "Temporoparietalis muscle"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "occipitalis",
+  "side": "l",
+  "tissue": "tendon",
+  "triangles": 4020,
+  "structures": [
+   "Epicranial aponeurosis"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "occipitalis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 3209,
+  "structures": [
+   "Occipitalis muscle",
+   "Temporoparietalis muscle"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "occipitalis",
+  "side": "r",
+  "tissue": "tendon",
+  "triangles": 4018,
+  "structures": [
+   "Epicranial aponeurosis"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "orbicularis-oculi",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1174,
+  "structures": [
+   "Orbital part of orbicularis oculi",
+   "Palpebral part of orbicularis oculi"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "orbicularis-oculi",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1176,
+  "structures": [
+   "Orbital part of orbicularis oculi",
+   "Palpebral part of orbicularis oculi"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "pterygoid",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 658,
+  "structures": [
+   "Inferior head of lateral pterygoid muscle",
+   "Medial pterygoid muscle",
+   "Superior head of lateral pterygoid muscle"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "pterygoid",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 658,
+  "structures": [
+   "Inferior head of lateral pterygoid muscle",
+   "Medial pterygoid muscle",
+   "Superior head of lateral pterygoid muscle"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "temporalis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 2048,
+  "structures": [
+   "Temporalis muscle"
+  ]
+ },
+ {
+  "region": "face-muscles",
+  "struct": "temporalis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 2046,
+  "structures": [
+   "Temporalis muscle"
+  ]
+ },
+ {
+  "region": "foot-muscles",
+  "struct": "big-toe-muscles",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1780,
+  "structures": [
+   "Abductor hallucis",
+   "Extensor hallucis brevis",
+   "Lateral head of flexor hallucis brevis",
+   "Medial head of flexor hallucis brevis",
+   "Oblique head of adductor hallucis",
+   "Transverse head of adductor hallucis"
+  ]
+ },
+ {
+  "region": "foot-muscles",
+  "struct": "big-toe-muscles",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1792,
+  "structures": [
+   "Abductor hallucis",
+   "Extensor hallucis brevis",
+   "Lateral head of flexor hallucis brevis",
+   "Medial head of flexor hallucis brevis",
+   "Oblique head of adductor hallucis",
+   "Transverse head of adductor hallucis"
+  ]
+ },
+ {
+  "region": "foot-muscles",
+  "struct": "dorsal-foot",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 679,
+  "structures": [
+   "Extensor digitorum brevis"
+  ]
+ },
+ {
+  "region": "foot-muscles",
+  "struct": "dorsal-foot",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 675,
+  "structures": [
+   "Extensor digitorum brevis"
+  ]
+ },
+ {
+  "region": "foot-muscles",
+  "struct": "little-toe-muscles",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 548,
+  "structures": [
+   "(Opponens digiti minimi muscle of foot)",
+   "Abductor digiti minimi of foot",
+   "Flexor digiti minimi of foot"
+  ]
+ },
+ {
+  "region": "foot-muscles",
+  "struct": "little-toe-muscles",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 550,
+  "structures": [
+   "(Opponens digiti minimi muscle of foot)",
+   "Abductor digiti minimi of foot",
+   "Flexor digiti minimi of foot"
+  ]
+ },
+ {
+  "region": "foot-muscles",
+  "struct": "plantar-fascia",
+  "side": "l",
+  "tissue": "tendon",
+  "triangles": 80,
+  "structures": [
+   "Plantar aponeurosis"
+  ]
+ },
+ {
+  "region": "foot-muscles",
+  "struct": "plantar-fascia",
+  "side": "r",
+  "tissue": "tendon",
+  "triangles": 80,
+  "structures": [
+   "Plantar aponeurosis"
+  ]
+ },
+ {
+  "region": "foot-muscles",
+  "struct": "sole-muscles",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1914,
+  "structures": [
+   "Dorsal interossei muscles of foot",
+   "Flexor digitorum brevis",
+   "Lumbrical muscles of foot",
+   "Plantar interossei muscles",
+   "Quadratus plantae muscle"
+  ]
+ },
+ {
+  "region": "foot-muscles",
+  "struct": "sole-muscles",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1907,
+  "structures": [
+   "Dorsal interossei muscles of foot",
+   "Flexor digitorum brevis",
+   "Lumbrical muscles of foot",
+   "Plantar interossei muscles",
+   "Quadratus plantae muscle"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "brachioradialis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1460,
+  "structures": [
+   "Brachioradialis muscle"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "brachioradialis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1460,
+  "structures": [
+   "Brachioradialis muscle"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "ecu",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 297,
+  "structures": [
+   "Humeral head of extensor carpi ulnaris",
+   "Ulnar head of extensor carpi ulnaris"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "ecu",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 297,
+  "structures": [
+   "Humeral head of extensor carpi ulnaris",
+   "Ulnar head of extensor carpi ulnaris"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "finger-extensors",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1952,
+  "structures": [
+   "Extensor digiti minimi",
+   "Extensor digitorum",
+   "Extensor indicis"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "finger-extensors",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1952,
+  "structures": [
+   "Extensor digiti minimi",
+   "Extensor digitorum",
+   "Extensor indicis"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "finger-flexors",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 4564,
+  "structures": [
+   "Flexor digitorum profundus",
+   "Flexor pollicis longus",
+   "Humero-ulnar head of flexor digitorum superficialis",
+   "Radial head of flexor digitorum superficialis"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "finger-flexors",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 4564,
+  "structures": [
+   "Flexor digitorum profundus",
+   "Flexor pollicis longus",
+   "Humero-ulnar head of flexor digitorum superficialis",
+   "Radial head of flexor digitorum superficialis"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "pronators",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1445,
+  "structures": [
+   "Deep head of pronator teres",
+   "Pronator quadratus",
+   "Superficial head of pronator teres"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "pronators",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1445,
+  "structures": [
+   "Deep head of pronator teres",
+   "Pronator quadratus",
+   "Superficial head of pronator teres"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "supinator",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 550,
+  "structures": [
+   "Supinator"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "supinator",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 550,
+  "structures": [
+   "Supinator"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "thumb-extensors",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1125,
+  "structures": [
+   "Abductor pollicis longus",
+   "Extensor pollicis brevis",
+   "Extensor pollicis longus"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "thumb-extensors",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1129,
+  "structures": [
+   "Abductor pollicis longus",
+   "Extensor pollicis brevis",
+   "Extensor pollicis longus"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "wrist-extensors",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1360,
+  "structures": [
+   "Extensor carpi radialis brevis",
+   "Extensor carpi radialis longus"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "wrist-extensors",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1361,
+  "structures": [
+   "Extensor carpi radialis brevis",
+   "Extensor carpi radialis longus"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "wrist-flexors",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 2290,
+  "structures": [
+   "Flexor carpi radialis",
+   "Humeral head of flexor carpi ulnaris",
+   "Palmaris longus muscle",
+   "Ulnar head of flexor carpi ulnaris"
+  ]
+ },
+ {
+  "region": "forearm-muscles",
+  "struct": "wrist-flexors",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 2293,
+  "structures": [
+   "Flexor carpi radialis",
+   "Humeral head of flexor carpi ulnaris",
+   "Palmaris longus muscle",
+   "Ulnar head of flexor carpi ulnaris"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "deep-rotators",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1802,
+  "structures": [
+   "Inferior gemellus muscle",
+   "Obturator internus",
+   "Quadratus femoris muscle",
+   "Superior gemellus muscle"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "deep-rotators",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1816,
+  "structures": [
+   "Inferior gemellus muscle",
+   "Obturator internus",
+   "Quadratus femoris muscle",
+   "Superior gemellus muscle"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "gluteus-maximus",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 664,
+  "structures": [
+   "Gluteus maximus muscle"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "gluteus-maximus",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 662,
+  "structures": [
+   "Gluteus maximus muscle"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "gluteus-medius",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1337,
+  "structures": [
+   "Gluteus medius muscle"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "gluteus-medius",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1336,
+  "structures": [
+   "Gluteus medius muscle"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "gluteus-minimus",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1248,
+  "structures": [
+   "Gluteus minimus muscle"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "gluteus-minimus",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1246,
+  "structures": [
+   "Gluteus minimus muscle"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "iliopsoas",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 2127,
+  "structures": [
+   "Iliacus muscle",
+   "Psoas major"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "iliopsoas",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 2125,
+  "structures": [
+   "Iliacus muscle",
+   "Psoas major"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "piriformis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 352,
+  "structures": [
+   "Piriformis muscle"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "piriformis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 352,
+  "structures": [
+   "Piriformis muscle"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "tfl",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 529,
+  "structures": [
+   "Tensor fasciae latae"
+  ]
+ },
+ {
+  "region": "gluteal-muscles",
+  "struct": "tfl",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 528,
+  "structures": [
+   "Tensor fasciae latae"
+  ]
+ },
+ {
+  "region": "hand-muscles",
+  "struct": "hand-interossei",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1350,
+  "structures": [
+   "Dorsal interossei muscles of hand",
+   "Lumbrical muscles of hand",
+   "Palmar interossei muscles"
+  ]
+ },
+ {
+  "region": "hand-muscles",
+  "struct": "hand-interossei",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1350,
+  "structures": [
+   "Dorsal interossei muscles of hand",
+   "Lumbrical muscles of hand",
+   "Palmar interossei muscles"
+  ]
+ },
+ {
+  "region": "hand-muscles",
+  "struct": "hypothenar",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 712,
+  "structures": [
+   "Abductor digiti minimi of hand",
+   "Flexor digiti minimi of hand",
+   "Opponens digiti minimi muscle of hand"
+  ]
+ },
+ {
+  "region": "hand-muscles",
+  "struct": "hypothenar",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 712,
+  "structures": [
+   "Abductor digiti minimi of hand",
+   "Flexor digiti minimi of hand",
+   "Opponens digiti minimi muscle of hand"
+  ]
+ },
+ {
+  "region": "hand-muscles",
+  "struct": "thenar",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 2143,
+  "structures": [
+   "Abductor pollicis brevis",
+   "Deep head of flexor pollicis brevis",
+   "Oblique head of adductor pollicis",
+   "Opponens pollicis muscle",
+   "Superficial head of flexor pollicis brevis",
+   "Transverse head of adductor pollicis"
+  ]
+ },
+ {
+  "region": "hand-muscles",
+  "struct": "thenar",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 2145,
+  "structures": [
+   "Abductor pollicis brevis",
+   "Deep head of flexor pollicis brevis",
+   "Oblique head of adductor pollicis",
+   "Opponens pollicis muscle",
+   "Superficial head of flexor pollicis brevis",
+   "Transverse head of adductor pollicis"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "deep-neck-flexors",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 5046,
+  "structures": [
+   "Longus capitis muscle",
+   "Longus colli muscle"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "deep-neck-flexors",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 5050,
+  "structures": [
+   "Longus capitis muscle",
+   "Longus colli muscle"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "hyoid-muscles",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 2884,
+  "structures": [
+   "Anterior belly of digastric muscle",
+   "Geniohyoid muscle",
+   "Intermediate tendon of digastric muscle",
+   "Mylohyoid muscle",
+   "Omohyoid muscle",
+   "Posterior belly of digastric muscle",
+   "Sternohyoid muscle",
+   "Sternothyroid muscle",
+   "Stylohyoid muscle",
+   "Thyrohyoid muscle"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "hyoid-muscles",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 2880,
+  "structures": [
+   "Anterior belly of digastric muscle",
+   "Geniohyoid muscle",
+   "Intermediate tendon of digastric muscle",
+   "Mylohyoid muscle",
+   "Omohyoid muscle",
+   "Posterior belly of digastric muscle",
+   "Sternohyoid muscle",
+   "Sternothyroid muscle",
+   "Stylohyoid muscle",
+   "Thyrohyoid muscle"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "levator-scapulae",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 615,
+  "structures": [
+   "Levator scapulae"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "levator-scapulae",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 615,
+  "structures": [
+   "Levator scapulae"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "neck-extensors",
+  "side": "m",
+  "tissue": "muscle",
+  "triangles": 5822,
+  "structures": [
+   "Iliocostalis colli muscle",
+   "Interspinales colli muscles",
+   "Longissimus capitis muscle",
+   "Longissimus colli muscle",
+   "Multifidus colli muscle",
+   "Semispinalis colli muscle",
+   "Spinalis capitis muscle",
+   "Spinalis colli muscle"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "scalenes",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1052,
+  "structures": [
+   "Scalenus anterior muscle",
+   "Scalenus medius muscle",
+   "Scalenus posterior muscle"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "scalenes",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1044,
+  "structures": [
+   "Scalenus anterior muscle",
+   "Scalenus medius muscle",
+   "Scalenus posterior muscle"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "scm",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 987,
+  "structures": [
+   "Sternocleidomastoid muscle"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "scm",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 988,
+  "structures": [
+   "Sternocleidomastoid muscle"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "splenius",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1912,
+  "structures": [
+   "Splenius capitis muscle",
+   "Splenius colli muscle"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "splenius",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1912,
+  "structures": [
+   "Splenius capitis muscle",
+   "Splenius colli muscle"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "suboccipital",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1570,
+  "structures": [
+   "Obliquus inferior capitis muscle",
+   "Obliquus superior capitis muscle",
+   "Rectus anterior capitis muscle",
+   "Rectus lateralis capitis muscle",
+   "Rectus posterior major capitis muscle",
+   "Rectus posterior minor capitis muscle"
+  ]
+ },
+ {
+  "region": "neck-muscles",
+  "struct": "suboccipital",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1564,
+  "structures": [
+   "Obliquus inferior capitis muscle",
+   "Obliquus superior capitis muscle",
+   "Rectus anterior capitis muscle",
+   "Rectus lateralis capitis muscle",
+   "Rectus posterior major capitis muscle",
+   "Rectus posterior minor capitis muscle"
+  ]
+ },
+ {
+  "region": "pelvic-floor",
+  "struct": "anal-sphincter",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 494,
+  "structures": [
+   "External anal sphincter",
+   "Pubo-analis muscle"
+  ]
+ },
+ {
+  "region": "pelvic-floor",
+  "struct": "anal-sphincter",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 492,
+  "structures": [
+   "External anal sphincter",
+   "Pubo-analis muscle"
+  ]
+ },
+ {
+  "region": "pelvic-floor",
+  "struct": "levator-ani",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1576,
+  "structures": [
+   "Coccygeus muscle",
+   "Iliococcygeus muscle",
+   "Pubococcygeus muscle",
+   "Tendinous arch of levator ani"
+  ]
+ },
+ {
+  "region": "pelvic-floor",
+  "struct": "levator-ani",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1572,
+  "structures": [
+   "Coccygeus muscle",
+   "Iliococcygeus muscle",
+   "Pubococcygeus muscle",
+   "Tendinous arch of levator ani"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "deltoid-back",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 872,
+  "structures": [
+   "Scapular spinal part of deltoid muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "deltoid-back",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 875,
+  "structures": [
+   "Scapular spinal part of deltoid muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "deltoid-front",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 690,
+  "structures": [
+   "Clavicular part of deltoid muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "deltoid-front",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 689,
+  "structures": [
+   "Clavicular part of deltoid muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "deltoid-side",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 696,
+  "structures": [
+   "Acromial part of deltoid muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "deltoid-side",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 696,
+  "structures": [
+   "Acromial part of deltoid muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "infraspinatus",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 874,
+  "structures": [
+   "Infraspinatus muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "infraspinatus",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 872,
+  "structures": [
+   "Infraspinatus muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "subscapularis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 586,
+  "structures": [
+   "Subscapularis muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "subscapularis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 590,
+  "structures": [
+   "Subscapularis muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "supraspinatus",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 294,
+  "structures": [
+   "Supraspinatus muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "supraspinatus",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 290,
+  "structures": [
+   "Supraspinatus muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "teres-major",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 308,
+  "structures": [
+   "Teres major muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "teres-major",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 306,
+  "structures": [
+   "Teres major muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "teres-minor",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 304,
+  "structures": [
+   "Teres minor muscle"
+  ]
+ },
+ {
+  "region": "shoulder-muscles",
+  "struct": "teres-minor",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 304,
+  "structures": [
+   "Teres minor muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "adductors",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 4845,
+  "structures": [
+   "(Adductor minimus)",
+   "Adductor brevis",
+   "Adductor longus",
+   "Adductor magnus",
+   "Gracilis muscle",
+   "Obturator externus",
+   "Pectineus muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "adductors",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 4860,
+  "structures": [
+   "(Adductor minimus)",
+   "Adductor brevis",
+   "Adductor longus",
+   "Adductor magnus",
+   "Gracilis muscle",
+   "Obturator externus",
+   "Pectineus muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "biceps-femoris",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 2038,
+  "structures": [
+   "Long head of biceps femoris",
+   "Short head of biceps femoris"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "biceps-femoris",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 2038,
+  "structures": [
+   "Long head of biceps femoris",
+   "Short head of biceps femoris"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "it-band",
+  "side": "l",
+  "tissue": "tendon",
+  "triangles": 9716,
+  "structures": [
+   "Iliotibial tract"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "it-band",
+  "side": "r",
+  "tissue": "tendon",
+  "triangles": 9716,
+  "structures": [
+   "Iliotibial tract"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "rectus-femoris",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1654,
+  "structures": [
+   "Rectus femoris muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "rectus-femoris",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1654,
+  "structures": [
+   "Rectus femoris muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "sartorius",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 990,
+  "structures": [
+   "Sartorius muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "sartorius",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 991,
+  "structures": [
+   "Sartorius muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "semimembranosus",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1485,
+  "structures": [
+   "Semimembranosus muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "semimembranosus",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1486,
+  "structures": [
+   "Semimembranosus muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "semitendinosus",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 858,
+  "structures": [
+   "Semitendinosus muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "semitendinosus",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 858,
+  "structures": [
+   "Semitendinosus muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "vastus-intermedius",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1232,
+  "structures": [
+   "Vastus intermedius muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "vastus-intermedius",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1232,
+  "structures": [
+   "Vastus intermedius muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "vastus-lateralis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1869,
+  "structures": [
+   "Vastus lateralis muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "vastus-lateralis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1868,
+  "structures": [
+   "Vastus lateralis muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "vastus-medialis",
+  "side": "l",
+  "tissue": "muscle",
+  "triangles": 1290,
+  "structures": [
+   "Vastus medialis muscle"
+  ]
+ },
+ {
+  "region": "thigh-muscles",
+  "struct": "vastus-medialis",
+  "side": "r",
+  "tissue": "muscle",
+  "triangles": 1291,
+  "structures": [
+   "Vastus medialis muscle"
+  ]
+ }
+]
